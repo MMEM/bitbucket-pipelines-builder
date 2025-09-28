@@ -1,4 +1,4 @@
-FROM python:3.7-alpine3.12
+FROM python:3.7-alpine3.18
 
 RUN pip install --upgrade --user awscli
 RUN apk add git \
@@ -13,7 +13,7 @@ RUN apk add git \
 RUN curl -o /usr/local/bin/ecs-cli https://s3.amazonaws.com/amazon-ecs-cli/ecs-cli-linux-amd64-latest
 RUN chmod 755 /usr/local/bin/ecs-cli
 
-RUN npm install -g serverless
+RUN npm install -g serverless@3
 #RUN curl -o- -L https://slss.io/install | bash
 
 # Add aws to the path
