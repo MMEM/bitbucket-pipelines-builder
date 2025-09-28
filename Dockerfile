@@ -1,4 +1,4 @@
-FROM python:3.7-alpine3.18
+FROM python:3.12-alpine3.22
 
 RUN pip install --upgrade --user awscli
 RUN apk add git \
